@@ -1,0 +1,13 @@
+{
+  "name": "messagerie-locale",
+  "version": "1.0.0",
+  "description": "Messagerie, photos et appels sur le réseau WiFi local",
+  "engines": { "node": ">=18" },
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.19.2",
+    "selfsigned": "^2.4.1",
+    "socket.io": "^4.7.5"
+  }
+}
